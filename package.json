@@ -437,7 +437,7 @@
     "@anthropic-ai/tokenizer": "^0.0.4",
     "archiver": "^8.0.0",
     "gpt-tokenizer": "^3.4.0",
-    "ignore": "^7.0.5",
+    "ignore": "^7.0.6",
     "isbinaryfile": "^6.0.0"
   },
   "devDependencies": {
